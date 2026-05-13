@@ -1,0 +1,10 @@
+gsc-service-account.json
+.env
+gsc_data.json
+gsc_after.json
+strategy.md
+ghl-playbook.md
+seo-applied.md
+seo-impact.md
+__pycache__/
+*.pyc
